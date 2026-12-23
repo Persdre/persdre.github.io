@@ -65,6 +65,7 @@ Beyond finance, I work on LLM multi-agent systems ([MegaAgent](https://arxiv.org
 # 📰 News
 
 <div class="news-container">
+  <div class="news-item"><div class="news-date">Dec 2026</div><div class="news-text">🎉 <strong>ICLR'27:</strong> 2 papers accepted to ICLR 2027.</div></div>
   <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">🎉 <strong>NeurIPS'26:</strong> 3 papers accepted to NeurIPS 2026, including my first-author paper <em>Treat Bias as Noise</em>. Looking forward to seeing you in Sydney! [<a href="https://arxiv.org/abs/2602.01528">Paper</a>]</div></div>
   <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">📝 <strong>PaperWeekly:</strong> Republished two of my RedNote posts as a combined article on research trends and acceptance rates across 42,123 ICLR papers (2017–2026), with my permission. [<a href="https://mp.weixin.qq.com/s/CnOUUNABeEm9DUp4EMFEAw">Article (Chinese)</a>]</div></div>
   <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">🎉 <strong>AACL-IJCNLP'26:</strong> LLM Agent Memory: A Survey from a Unified Representation–Management Perspective accepted to AACL-IJCNLP 2026 Main. [<a href="https://openreview.net/forum?id=KPs1EgGKcT">Paper</a>]</div></div>
