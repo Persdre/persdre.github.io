@@ -60,8 +60,6 @@ redirect_from:
 
 Beyond finance, I work on LLM multi-agent systems ([MegaAgent](https://arxiv.org/abs/2408.09955), ACL'25: a 590-agent fully autonomous system) and foundation model analysis ([LLM DNA](https://arxiv.org/abs/2509.24496), ICLR'26 <span class="news-hot">Oral</span>). My work has appeared at **ICLR, NeurIPS, ICML, ACL, EMNLP, COLM, and LOG**, with several <span class="news-hot">Oral</span> presentations and an **Outstanding Reviewer Award** (EACL 2026).
 
-<p class="qw-cta">I am always happy to chat about research, collaborations, PhD applications, or life choices. Reach me at <a href="mailto:persdre@gmail.com">persdre@gmail.com</a>.</p>
-
 # 📰 News
 
 <div class="news-container">
