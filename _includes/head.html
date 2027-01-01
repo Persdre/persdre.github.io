@@ -14,6 +14,9 @@
 <link rel="stylesheet" href="/assets/css/main.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
 
 <meta http-equiv="cleartype" content="on">
-<head>
-  <base target="_blank">
-</head>
+{% if page.url == "/" or page.url == "/zh/" %}
+<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+<link rel="alternate" hreflang="zh-Hans" href="{{ '/zh/' | absolute_url }}">
+<link rel="alternate" type="text/markdown" href="{{ '/profile.md' | absolute_url }}">
+{% include person.html %}
+{% endif %}

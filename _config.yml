@@ -7,6 +7,7 @@
 
 # Site Settings
 title                    : "Qian Wang"
+url                      : "https://persdre.github.io"
 description              : ""
 repository               : "persdre/persdre.github.io"
 google_scholar_stats_use_cdn : true

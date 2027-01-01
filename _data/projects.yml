@@ -1,0 +1,20 @@
+- name: CryptoTrade
+  repo: Xtra-Computing/CryptoTrade
+  paper: https://aclanthology.org/2024.emnlp-main.63/
+  en: A trading agent that combines blockchain data with news and reviews its past decisions.
+  zh: 结合链上数据和新闻，让交易智能体复盘之前的决策。
+- name: MegaAgent
+  repo: Xtra-Computing/MegaAgent
+  paper: https://arxiv.org/abs/2408.09955
+  en: A framework for coordinating hundreds of agents on a shared task.
+  zh: 研究如何让数百个智能体分工完成同一项任务。
+- name: EX-Graph
+  repo: Persdre/EX-Graph
+  paper: https://openreview.net/forum?id=juE0rWGCJW
+  en: A dataset linking Ethereum wallets with public activity on X.
+  zh: 将以太坊钱包与X上的公开活动关联起来的数据集。
+- name: FS-ReasoningAgent
+  repo: Persdre/FS-ReasoningAgent
+  paper: https://arxiv.org/abs/2410.12464
+  en: An agent that separates facts from opinions when reading financial news.
+  zh: 让智能体在阅读金融新闻时区分事实与观点。

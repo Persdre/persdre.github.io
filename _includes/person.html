@@ -1,0 +1,29 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "inLanguage": {{ page.lang | default: "en" | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "{{ '/' | absolute_url }}#person",
+    "name": {{ site.author.name | jsonify }},
+    "alternateName": "persdre",
+    "url": {{ '/' | absolute_url | jsonify }},
+    "image": {{ site.author.avatar | absolute_url | jsonify }},
+    "description": {{ page.excerpt | jsonify }},
+    "jobTitle": "Computer Science PhD Candidate",
+    "affiliation": {"@type":"CollegeOrUniversity","name":"National University of Singapore","url":"https://www.comp.nus.edu.sg/"},
+    "worksFor": {"@type":"Organization","name":"MS Capital"},
+    "knowsAbout": ["AI for finance","Large language models","Multi-agent systems","Bias in AI decision-making"],
+    "sameAs": [
+      {{ site.author.googlescholar | jsonify }},
+      "https://github.com/{{ site.author.github }}",
+      "https://x.com/{{ site.author.twitter }}",
+      "https://www.xiaohongshu.com/user/profile/{{ site.author.xiaohongshu }}",
+      "https://www.zhihu.com/people/{{ site.author.zhihu }}",
+      "https://space.bilibili.com/{{ site.author.bilibili }}"
+    ]
+  }
+}
+</script>

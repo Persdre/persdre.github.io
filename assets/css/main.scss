@@ -541,3 +541,46 @@ $qw-honor-soft: #e8f1fb; // light blue (water); gold is used only for text/borde
     vertical-align: middle;
     &:empty { display: none; }
 }
+
+/* Profile and writing archive */
+.qw-intro, .qw-intro nav, .qw-links {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: .35em 1.25em;
+}
+.qw-intro {
+    justify-content: space-between;
+    margin-bottom: .45em;
+    nav { font-size: .85em; }
+}
+.page__content .qw-intro h1 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 2em;
+    letter-spacing: -.035em;
+    &:before, &:after { display: none; }
+}
+.qw-links { font-weight: 600; font-size: .92em; }
+.qw-intro a, .qw-links a, .qw-index a {
+    text-decoration: none;
+    &:hover, &:focus { text-decoration: underline; }
+}
+.qw-now {
+    border-left: 3px solid $qw-accent;
+    padding: .85em 1.1em;
+    margin: 1.2em 0 1.6em;
+    background: $qw-panel;
+    strong { color: $qw-accent; font-size: .89em; }
+    p { margin: .3em 0 .6em; }
+    p:last-child { margin-bottom: 0; }
+}
+.qw-index {
+    margin: 0 0 1.6em;
+    > div { border-bottom: 1px solid $qw-line; padding: .75em 0; }
+    > div > a { font-weight: 650; }
+    p { font-size: .94em; margin: .2em 0 0; }
+}
+#projects, #research-contact, #notes { scroll-margin-top: 5em; }
+html[lang="zh-Hans"] .page__content p { line-height: 1.85; }

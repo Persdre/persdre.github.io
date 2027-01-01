@@ -1,0 +1,38 @@
+---
+layout: null
+permalink: /profile.md
+sitemap: false
+---
+# {{ site.author.name }} (@{{ site.author.github }})
+
+[English]({{ '/' | absolute_url }}) · [中文]({{ '/zh/' | absolute_url }}) · [Essays]({{ '/writing/' | absolute_url }})
+
+Qian Wang is a Computer Science PhD candidate at the National University of Singapore (NUS), advised by Bingsheng He in the Xtra Computing Group. Qian studies how language models use financial evidence, how agents collaborate and how bias affects model judgments.
+
+Qian Wang在新加坡国立大学攻读计算机科学博士，研究金融大模型、多智能体协作与AI决策偏见。
+
+## Background
+
+- 2017–2019 · Undergraduate study in chemistry, Zhiyuan Honors Program, Shanghai Jiao Tong University.
+- 2019–2022 · B.Comp. in Computer Science, minor in Economics, NUS.
+- 2023–present · PhD candidate in Computer Science, NUS.
+- 2026–present · Quantitative researcher at MS Capital, Singapore.
+
+## Current interests (January 2027)
+
+Cross-market financial disclosures, robustness of LLM judges and human oversight of AI agents.
+
+## Selected research
+
+- [CrossAlpha](https://arxiv.org/abs/2605.29286) · EMNLP 2026
+- [Treat Bias as Noise](https://arxiv.org/abs/2602.01528) · NeurIPS 2026
+- [Judging Bias in LRMs](https://arxiv.org/abs/2504.09946) · COLM 2025
+- [Publications]({{ '/' | absolute_url }}#-selected-publications) · [Scholar]({{ site.author.googlescholar }})
+
+## Open-source projects
+{% for work in site.data.projects %}
+- [{{ work.name }}](https://github.com/{{ work.repo }}) · {{ work.en }} [Paper]({{ work.paper }}){% endfor %}
+
+## Profiles
+
+[GitHub](https://github.com/{{ site.author.github }}) · [X](https://x.com/{{ site.author.twitter }}) · [RedNote](https://www.xiaohongshu.com/user/profile/{{ site.author.xiaohongshu }})

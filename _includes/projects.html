@@ -1,0 +1,8 @@
+<div class="qw-index">
+{% for work in site.data.projects %}
+  <div>
+    <a href="https://github.com/{{ work.repo }}">{{ work.name }}</a>
+    <p>{% if page.lang == "zh-Hans" %}{{ work.zh }} <a href="{{ work.paper }}">论文</a>{% else %}{{ work.en }} <a href="{{ work.paper }}">Paper</a>{% endif %}</p>
+  </div>
+{% endfor %}
+</div>

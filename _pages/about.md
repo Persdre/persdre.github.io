@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Qian Wang is a Computer Science PhD candidate at the National University of Singapore researching financial language models, multi-agent systems and bias in AI decisions."
 author_profile: true
 redirect_from: 
   - /about/
@@ -11,6 +11,10 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 <div class="qw-hero">
+  <div class="qw-intro">
+    <h1>Qian Wang</h1>
+    <nav aria-label="Profile versions"><a href="/zh/" lang="zh-Hans">中文简介</a><a href="/profile.md">Markdown</a></nav>
+  </div>
   <div class="qw-subtitle">
     <div>CS Ph.D. Candidate @ <a href="https://www.comp.nus.edu.sg/">National University of Singapore</a> &middot; Advisor: <a href="https://www.comp.nus.edu.sg/~hebs/">Prof. Bingsheng He</a></div>
   </div>
@@ -26,7 +30,15 @@ redirect_from:
 
 </div>
 
-<p class="qw-thesis">Hi! I build LLMs that read financial text and turn it into investment decisions, and I study the biases that bend their judgment.</p>
+<p class="qw-thesis">I study how language models make financial decisions and what can lead them astray.</p>
+
+I work in the Xtra Computing Group at NUS. I started in chemistry at Shanghai Jiao Tong University, then studied computer science and economics at NUS. Today I also work on quantitative research at MS Capital in Singapore.
+
+<aside class="qw-now" aria-label="Current research">
+  <strong>Now · January 2027</strong>
+  <p>If two models read the same annual report but reach different conclusions, which evidence changed their minds? I’m interested in how agents weigh financial evidence and how people check an AI’s judgment.</p>
+  <div class="qw-links"><a href="#projects">Open-source projects →</a><a href="/writing/">Essays &amp; ideas →</a><a href="#research-contact">Research contact →</a></div>
+</aside>
 
 <div class="qw-pipeline">
   <div class="qw-stage">
@@ -64,7 +76,7 @@ Beyond finance, I work on LLM multi-agent systems ([MegaAgent](https://arxiv.org
 
 <div class="news-container">
   <div class="news-item"><div class="news-date">Dec 2026</div><div class="news-text">🎉 <strong>ICLR'27:</strong> 2 papers accepted to ICLR 2027.</div></div>
-  <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">🎉 <strong>NeurIPS'26:</strong> 3 papers accepted to NeurIPS 2026, including my first-author paper <em>Treat Bias as Noise</em>. Looking forward to seeing you in Sydney! [<a href="https://arxiv.org/abs/2602.01528">Paper</a>]</div></div>
+  <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">🎉 <strong>NeurIPS'26:</strong> 3 papers accepted to NeurIPS 2026, including my first-author paper <em>Treat Bias as Noise</em>. [<a href="https://arxiv.org/abs/2602.01528">Paper</a>]</div></div>
   <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">📝 <strong>PaperWeekly:</strong> Republished two of my RedNote posts as a combined article on research trends and acceptance rates across 42,123 ICLR papers (2017–2026), with my permission. [<a href="https://mp.weixin.qq.com/s/CnOUUNABeEm9DUp4EMFEAw">Article (Chinese)</a>]</div></div>
   <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">🎉 <strong>AACL-IJCNLP'26:</strong> LLM Agent Memory: A Survey from a Unified Representation–Management Perspective accepted to AACL-IJCNLP 2026 Main. [<a href="https://openreview.net/forum?id=KPs1EgGKcT">Paper</a>]</div></div>
   <div class="news-item"><div class="news-date">Aug 2026</div><div class="news-text">🎉 <strong>EMNLP'26:</strong> CrossAlpha accepted to EMNLP 2026 Findings. See you in Budapest! [<a href="https://arxiv.org/abs/2605.29286">PDF</a>]</div></div>
@@ -405,6 +417,16 @@ Click a topic to filter; my name is shown in **bold**. The complete list is on m
   }
 })();
 </script>
+
+# Projects
+{: #projects}
+
+{% include projects.html %}
+
+<div class="qw-now" id="research-contact">
+  <strong>Research collaborations</strong>
+  <p>I’m especially interested in comparing financial disclosures across markets, evaluating LLM judges and studying how people check an agent’s work. For a research collaboration, email <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> with the question or dataset you’re working on.</p>
+</div>
 
 # 📖 Education
 
