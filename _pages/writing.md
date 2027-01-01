@@ -32,4 +32,4 @@ How do you know a research question is worth a year of your life? I write about 
   <div><a href="https://x.com/persdre/status/2115883634976862555">EMNLP散会之后</a><p>从海报和报告里观察AI如何改变科研流程。</p></div>
 </div>
 
-[Research and publications](/#-selected-publications) · [中文简介](/zh/)
+[Research and publications](/#-selected-publications) / [中文简介](/zh/)

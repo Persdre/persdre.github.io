@@ -16,7 +16,7 @@ redirect_from:
     <nav aria-label="Profile versions"><a href="/zh/" lang="zh-Hans">中文简介</a><a href="/profile.md">Markdown</a></nav>
   </div>
   <div class="qw-subtitle">
-    <div>CS Ph.D. Candidate @ <a href="https://www.comp.nus.edu.sg/">National University of Singapore</a> &middot; Advisor: <a href="https://www.comp.nus.edu.sg/~hebs/">Prof. Bingsheng He</a></div>
+    <div>CS Ph.D. Candidate @ <a href="https://www.comp.nus.edu.sg/">National University of Singapore</a><br>Advisor: <a href="https://www.comp.nus.edu.sg/~hebs/">Prof. Bingsheng He</a></div>
   </div>
 
   <div class="qw-badges" aria-label="Profile badges">
@@ -35,7 +35,7 @@ redirect_from:
 I work in the Xtra Computing Group at NUS. I started in chemistry at Shanghai Jiao Tong University, then studied computer science and economics at NUS. Today I also work on quantitative research at MS Capital in Singapore.
 
 <aside class="qw-now" aria-label="Current research">
-  <strong>Now · January 2027</strong>
+  <strong>Now (January 2027)</strong>
   <p>If several AI agents agree, did they independently check the evidence or just follow one another? I’m interested in how people can tell the difference.</p>
   <div class="qw-links"><a href="#projects">Open-source projects →</a><a href="/writing/">Essays &amp; ideas →</a><a href="#research-contact">Research contact →</a></div>
 </aside>
@@ -436,14 +436,14 @@ Click a topic to filter; my name is shown in **bold**. The complete list is on m
     <div class="timeline-content">
       <h3><a href="https://www.comp.nus.edu.sg/">National University of Singapore</a></h3>
       <div class="timeline-date">Ph.D. in Computer Science</div>
-      <div class="timeline-detail"><strong>School of Computing</strong> &middot; Advisor: <a href="https://www.comp.nus.edu.sg/~hebs/">Prof. Bingsheng He</a> &middot; Xtra Computing Group</div>
+      <div class="timeline-detail"><strong>School of Computing</strong>, Advisor: <a href="https://www.comp.nus.edu.sg/~hebs/">Prof. Bingsheng He</a>, Xtra Computing Group</div>
     </div>
   </div>
   <div class="timeline-item">
     <div class="timeline-years">2019 &ndash; 2022</div>
     <div class="timeline-content">
       <h3><a href="https://www.comp.nus.edu.sg/">National University of Singapore</a></h3>
-      <div class="timeline-date">B.Comp. in Computer Science &middot; Minor in Economics</div>
+      <div class="timeline-date">B.Comp. in Computer Science, Minor in Economics</div>
     </div>
   </div>
   <div class="timeline-item">
@@ -463,7 +463,7 @@ Click a topic to filter; my name is shown in **bold**. The complete list is on m
     <div class="timeline-years">2026 &ndash; Now</div>
     <div class="timeline-content">
       <h3>MS Capital</h3>
-      <div class="timeline-date">Quant Researcher &middot; Singapore</div>
+      <div class="timeline-date">Quant Researcher, Singapore</div>
       <div class="timeline-detail"><strong>LLM-driven factor research</strong> on financial text.</div>
     </div>
   </div>
@@ -471,14 +471,14 @@ Click a topic to filter; my name is shown in **bold**. The complete list is on m
     <div class="timeline-years">2022</div>
     <div class="timeline-content">
       <h3><a href="https://oi-wiki.org/">OI Wiki</a></h3>
-      <div class="timeline-date">Algorithm Tutor &middot; GitHub</div>
+      <div class="timeline-date">Algorithm Tutor, GitHub</div>
     </div>
   </div>
   <div class="timeline-item">
     <div class="timeline-years">2021</div>
     <div class="timeline-content">
       <h3>Ant Group</h3>
-      <div class="timeline-date">Backend Engineer Intern &middot; Shanghai</div>
+      <div class="timeline-date">Backend Engineer Intern, Shanghai</div>
     </div>
   </div>
   <div class="timeline-item">

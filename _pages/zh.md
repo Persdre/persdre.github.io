@@ -12,7 +12,7 @@ excerpt: "Qian Wang，新加坡国立大学计算机科学博士候选人，主�
 我在[新加坡国立大学计算机学院](https://www.comp.nus.edu.sg/)攻读博士，导师是[Bingsheng He教授](https://www.comp.nus.edu.sg/~hebs/)。我的主要研究方向是**可信人工智能（Trustworthy AI）**。我想弄清楚，哪些因素会干扰大模型的判断，以及怎样通过评测和训练减少这些偏差。
 
 <aside class="qw-now">
-  <strong>最近在想 · 2027年1月</strong>
+  <strong>最近在想（2027年1月）</strong>
   <p>几个智能体给出相同的答案，是因为它们各自核实了证据，还是因为它们在互相跟随？人怎样才能分辨这两种情况？</p>
 </aside>
 
@@ -22,7 +22,7 @@ excerpt: "Qian Wang，新加坡国立大学计算机科学博士候选人，主�
 
 **多智能体协作。** 在[MegaAgent](https://arxiv.org/abs/2408.09955)里，我们把协作规模扩展到590个智能体，研究复杂任务如何拆分和分配。
 
-[按主题浏览论文](/#-selected-publications) · [Google Scholar]({{ site.author.googlescholar }})
+[按主题浏览论文](/#-selected-publications) / [Google Scholar]({{ site.author.googlescholar }})
 
 **在金融中的应用。** 在[CrossAlpha](https://arxiv.org/abs/2605.29286)中，我们研究一个市场的公司年报能否帮助预测另一个市场的股票收益。
 
