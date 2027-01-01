@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Qian Wang is a Computer Science PhD candidate at the National University of Singapore researching financial language models, multi-agent systems and bias in AI decisions."
+excerpt: "Qian Wang is a Computer Science PhD candidate at the National University of Singapore studying trustworthy AI, language model evaluation and multi-agent systems."
 author_profile: true
 redirect_from: 
   - /about/
@@ -30,47 +30,47 @@ redirect_from:
 
 </div>
 
-<p class="qw-thesis">I study how language models make financial decisions and what can lead them astray.</p>
+<p class="qw-thesis">I study trustworthy AI. My research focuses on how to detect and reduce bias in language models and how AI agents influence one another.</p>
 
 I work in the Xtra Computing Group at NUS. I started in chemistry at Shanghai Jiao Tong University, then studied computer science and economics at NUS. Today I also work on quantitative research at MS Capital in Singapore.
 
 <aside class="qw-now" aria-label="Current research">
   <strong>Now · January 2027</strong>
-  <p>If two models read the same annual report but reach different conclusions, which evidence changed their minds? I’m interested in how agents weigh financial evidence and how people check an AI’s judgment.</p>
+  <p>If several AI agents agree, did they independently check the evidence or just follow one another? I’m interested in how people can tell the difference.</p>
   <div class="qw-links"><a href="#projects">Open-source projects →</a><a href="/writing/">Essays &amp; ideas →</a><a href="#research-contact">Research contact →</a></div>
 </aside>
 
 <div class="qw-pipeline">
   <div class="qw-stage">
-    <div class="qw-stage-head"><span class="qw-stage-num">1</span>Data</div>
-    <p class="qw-stage-lede">Benchmarks the field is missing, built from the documents investors actually read.</p>
-    <ul>
-      <li><a href="https://arxiv.org/abs/2605.29286">CrossAlpha</a> <span class="venues">EMNLP'26</span><br>Do annual reports from one market predict returns in another?</li>
-      <li><a href="https://openreview.net/forum?id=juE0rWGCJW">EX-Graph</a> <span class="venues">ICLR'24</span><br>The first public dataset linking Ethereum wallets to X accounts.</li>
-    </ul>
-    <a class="research-more" href="#-selected-publications" data-goto-filter="fin">Papers &rarr;</a>
-  </div>
-  <div class="qw-stage">
-    <div class="qw-stage-head"><span class="qw-stage-num">2</span>Agents</div>
-    <p class="qw-stage-lede">Agents that reason over market information and trade on it.</p>
-    <ul>
-      <li><a href="https://aclanthology.org/2024.emnlp-main.63.pdf">CryptoTrade</a> <span class="venues">EMNLP'24</span><br>A reflective agent fusing on-chain and off-chain signals.</li>
-      <li><a href="https://arxiv.org/abs/2410.12464">FS-ReasoningAgent</a> <span class="venues">ICLR'25 FinAI Workshop</span><br>Separating facts from opinions makes trading decisions better.</li>
-    </ul>
-    <a class="research-more" href="#-selected-publications" data-goto-filter="fin">Papers &rarr;</a>
-  </div>
-  <div class="qw-stage">
-    <div class="qw-stage-head"><span class="qw-stage-num">3</span>Bias</div>
-    <p class="qw-stage-lede">Finding and removing the biases that sway an LLM's judgment.</p>
+    <div class="qw-stage-head"><span class="qw-stage-num">1</span>Trustworthy AI</div>
+    <p class="qw-stage-lede">What makes a language model change its judgment when the evidence stays the same?</p>
     <ul>
       <li><a href="https://arxiv.org/abs/2504.09946">Judging Bias in LRMs</a> <span class="venues">COLM'25</span><br>Reasoning models still fall for bandwagon, authority and position cues.</li>
       <li><a href="https://arxiv.org/abs/2602.01528">Treat Bias as Noise</a> <span class="venues">NeurIPS'26</span><br>RL training that keeps reasoning robust on biased prompts.</li>
     </ul>
     <a class="research-more" href="#-selected-publications" data-goto-filter="trust">Papers &rarr;</a>
   </div>
+  <div class="qw-stage">
+    <div class="qw-stage-head"><span class="qw-stage-num">2</span>Multi-Agent Systems</div>
+    <p class="qw-stage-lede">How do agents divide work, and when do they converge on the same ideas?</p>
+    <ul>
+      <li><a href="https://arxiv.org/abs/2408.09955">MegaAgent</a> <span class="venues">ACL'25</span><br>Up to 590 agents coordinate without a predefined workflow.</li>
+      <li><a href="#-selected-publications" data-goto-filter="mas">Diversity Collapse</a> <span class="venues">ACL'26 Findings</span><br>Close coordination can narrow the range of ideas a group produces.</li>
+    </ul>
+    <a class="research-more" href="#-selected-publications" data-goto-filter="mas">Papers &rarr;</a>
+  </div>
+  <div class="qw-stage">
+    <div class="qw-stage-head"><span class="qw-stage-num">3</span>Finance</div>
+    <p class="qw-stage-lede">Finance is one setting where I study how models use evidence.</p>
+    <ul>
+      <li><a href="https://arxiv.org/abs/2605.29286">CrossAlpha</a> <span class="venues">EMNLP'26</span><br>Do annual reports from one market predict returns in another?</li>
+      <li><a href="https://arxiv.org/abs/2410.12464">FS-ReasoningAgent</a> <span class="venues">ICLR'25 FinAI Workshop</span><br>Separating facts from opinions makes trading decisions better.</li>
+    </ul>
+    <a class="research-more" href="#-selected-publications" data-goto-filter="fin">Papers &rarr;</a>
+  </div>
 </div>
 
-Beyond finance, I work on LLM multi-agent systems ([MegaAgent](https://arxiv.org/abs/2408.09955), ACL'25: a 590-agent fully autonomous system) and foundation model analysis ([LLM DNA](https://arxiv.org/abs/2509.24496), ICLR'26 <span class="news-hot">Oral</span>). My work has appeared at **ICLR, NeurIPS, ICML, ACL, EMNLP, COLM, and LOG**, with several <span class="news-hot">Oral</span> presentations and an **Outstanding Reviewer Award** (EACL 2026).
+I also analyze foundation models ([LLM DNA](https://arxiv.org/abs/2509.24496), ICLR'26 <span class="news-hot">Oral</span>). My work has appeared at **ICLR, NeurIPS, ICML, ACL, EMNLP, COLM, and LOG**, with several <span class="news-hot">Oral</span> presentations and an **Outstanding Reviewer Award** (EACL 2026).
 
 # 📰 News
 
@@ -102,9 +102,9 @@ Click a topic to filter; my name is shown in **bold**. The complete list is on m
 
 <div class="pub-filter">
   <button class="active" data-filter="all">All</button>
-  <button data-filter="fin">📈 LLM for Finance</button>
-  <button data-filter="mas">🤖 Multi-Agent Systems</button>
   <button data-filter="trust">🛡️ Trustworthy AI</button>
+  <button data-filter="mas">🤖 Multi-Agent Systems</button>
+  <button data-filter="fin">📈 LLM for Finance</button>
   <button data-filter="rl">🎯 Reinforcement Learning</button>
   <button data-filter="fma">🔬 Foundation Model Analysis</button>
   <button data-filter="mem">🧠 Agent Memory</button>
@@ -425,7 +425,7 @@ Click a topic to filter; my name is shown in **bold**. The complete list is on m
 
 <div class="qw-now" id="research-contact">
   <strong>Research collaborations</strong>
-  <p>I’m especially interested in comparing financial disclosures across markets, evaluating LLM judges and studying how people check an agent’s work. For a research collaboration, email <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> with the question or dataset you’re working on.</p>
+  <p>I’m especially interested in evaluating LLM judges, reducing bias in reasoning models and studying how people oversee AI agents. For a research collaboration, email <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> with the question or dataset you’re working on.</p>
 </div>
 
 # 📖 Education

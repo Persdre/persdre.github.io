@@ -1,13 +1,13 @@
-- name: CryptoTrade
-  repo: Xtra-Computing/CryptoTrade
-  paper: https://aclanthology.org/2024.emnlp-main.63/
-  en: A trading agent that combines blockchain data with news and reviews its past decisions.
-  zh: 结合链上数据和新闻，让交易智能体复盘之前的决策。
 - name: MegaAgent
   repo: Xtra-Computing/MegaAgent
   paper: https://arxiv.org/abs/2408.09955
   en: A framework for coordinating hundreds of agents on a shared task.
   zh: 研究如何让数百个智能体分工完成同一项任务。
+- name: CryptoTrade
+  repo: Xtra-Computing/CryptoTrade
+  paper: https://aclanthology.org/2024.emnlp-main.63/
+  en: A trading agent that combines blockchain data with news and reviews its past decisions.
+  zh: 结合链上数据和新闻，让交易智能体复盘之前的决策。
 - name: EX-Graph
   repo: Persdre/EX-Graph
   paper: https://openreview.net/forum?id=juE0rWGCJW

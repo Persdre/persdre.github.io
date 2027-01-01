@@ -2,29 +2,29 @@
 permalink: /zh/
 lang: zh-Hans
 title: 中文简介
-excerpt: "Qian Wang，新加坡国立大学计算机科学博士候选人，研究金融大模型、多智能体协作和AI决策中的偏见。"
+excerpt: "Qian Wang，新加坡国立大学计算机科学博士候选人，主要研究可信人工智能（Trustworthy AI），关注大模型评测、决策偏见和多智能体协作。"
 ---
 
 # Qian Wang
 
 <div class="qw-links"><a href="/">English profile</a><a href="/writing/#notes">中文随笔</a><a href="/profile.md">Markdown</a></div>
 
-我在[新加坡国立大学计算机学院](https://www.comp.nus.edu.sg/)攻读博士，导师是[Bingsheng He教授](https://www.comp.nus.edu.sg/~hebs/)。我关心大模型怎样从金融文本中提取证据，以及哪些看似无关的信息会改变它的判断。
+我在[新加坡国立大学计算机学院](https://www.comp.nus.edu.sg/)攻读博士，导师是[Bingsheng He教授](https://www.comp.nus.edu.sg/~hebs/)。我的主要研究方向是**可信人工智能（Trustworthy AI）**。我想弄清楚，哪些因素会干扰大模型的判断，以及怎样通过评测和训练减少这些偏差。
 
 <aside class="qw-now">
   <strong>最近在想 · 2027年1月</strong>
-  <p>两个智能体读完同一份年报，为什么会得出不同的结论？如果它们给出的答案一致，我们又该怎样判断它们有没有各自核实过证据？</p>
+  <p>几个智能体给出相同的答案，是因为它们各自核实了证据，还是因为它们在互相跟随？人怎样才能分辨这两种情况？</p>
 </aside>
 
 ## 我在研究什么
-
-**金融文本。** 在[CrossAlpha](https://arxiv.org/abs/2605.29286)中，我们研究一个市场的公司年报能否帮助预测另一个市场的股票收益。
 
 **决策偏见。** 如果只告诉模型“其他评委都选了B”，它会改判吗？[我们研究了这类偏见](https://arxiv.org/abs/2504.09946)，又尝试用[强化学习](https://arxiv.org/abs/2602.01528)训练模型，让它根据题目里的证据独立判断。
 
 **多智能体协作。** 在[MegaAgent](https://arxiv.org/abs/2408.09955)里，我们把协作规模扩展到590个智能体，研究复杂任务如何拆分和分配。
 
 [按主题浏览论文](/#-selected-publications) · [Google Scholar]({{ site.author.googlescholar }})
+
+**在金融中的应用。** 在[CrossAlpha](https://arxiv.org/abs/2605.29286)中，我们研究一个市场的公司年报能否帮助预测另一个市场的股票收益。
 
 ## 从化学到计算机
 
@@ -36,4 +36,4 @@ excerpt: "Qian Wang，新加坡国立大学计算机科学博士候选人，研�
 
 ## 写作与合作
 
-我在[小红书](https://www.xiaohongshu.com/user/profile/{{ site.author.xiaohongshu }})和[X](https://x.com/{{ site.author.twitter }})记录做研究的过程，也把一些问题写成[长文](/writing/)。研究合作方向包括跨市场金融文本分析、大模型评测与人机协作。联系邮箱是[{{ site.author.email }}](mailto:{{ site.author.email }})。
+我在[小红书](https://www.xiaohongshu.com/user/profile/{{ site.author.xiaohongshu }})和[X](https://x.com/{{ site.author.twitter }})记录做研究的过程，也把一些问题写成[长文](/writing/)。研究合作方向包括大模型评测、推理偏见、多智能体协作与人机协作。联系邮箱是[{{ site.author.email }}](mailto:{{ site.author.email }})。

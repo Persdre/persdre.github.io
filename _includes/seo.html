@@ -8,7 +8,7 @@
   {% assign canonical_url = page.url | replace: "index.html", "" | prepend: site.url %}
 {% endif %}
 
-{% capture full_title %}{% if page.title and page.title != "" %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | AI for Finance &amp; Trustworthy AI · NUS{% endif %}{% endcapture %}
+{% capture full_title %}{% if page.title and page.title != "" %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | Trustworthy AI · NUS{% endif %}{% endcapture %}
 <title>{{ full_title | escape_once }}</title>
 
 {% assign seo_description = page.description | default: page.excerpt | default: site.description %}
