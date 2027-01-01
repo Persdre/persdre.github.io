@@ -71,6 +71,7 @@ I also analyze foundation models ([LLM DNA](https://arxiv.org/abs/2509.24496), I
 # 📰 News
 
 <div class="news-container">
+  <div class="news-item"><div class="news-date">Dec 2026</div><div class="news-text">🏆 I received the <strong>Research Achievement Award</strong> from NUS Computing for the second time, following my first award in 2024.</div></div>
   <div class="news-item"><div class="news-date">Dec 2026</div><div class="news-text">🎉 <strong>ICLR'27:</strong> 2 papers accepted to ICLR 2027.</div></div>
   <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">🎉 <strong>NeurIPS'26:</strong> 3 papers accepted to NeurIPS 2026, including my first-author paper <em>Treat Bias as Noise</em>. [<a href="https://arxiv.org/abs/2602.01528">Paper</a>]</div></div>
   <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">📝 <strong>PaperWeekly:</strong> Republished two of my RedNote posts as a combined article on research trends and acceptance rates across 42,123 ICLR papers (2017–2026), with my permission. [<a href="https://mp.weixin.qq.com/s/CnOUUNABeEm9DUp4EMFEAw">Article (Chinese)</a>]</div></div>
@@ -489,6 +490,11 @@ Click a topic to filter; my name is shown in **bold**. The complete list is on m
 # 🏆 Awards
 
 <ol class="awards-list">
+  <li class="award-item">
+    <time class="award-year" datetime="2026-12">2026</time>
+    <div class="award-copy"><h3>Research Achievement Award</h3><p>School of Computing, National University of Singapore (Semester 1, AY2026/2027)</p></div>
+    <div class="award-selectivity"></div>
+  </li>
   <li class="award-item">
     <time class="award-year" datetime="2026">2026</time>
     <div class="award-copy"><h3>Outstanding Reviewer Award</h3><p>EACL 2026</p></div>
