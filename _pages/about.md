@@ -34,11 +34,7 @@ redirect_from:
 
 I work in the Xtra Computing Group at NUS. I started in chemistry at Shanghai Jiao Tong University, then studied computer science and economics at NUS. Today I also work on quantitative research at MS Capital in Singapore.
 
-<aside class="qw-now" aria-label="Current research">
-  <strong>Now (January 2027)</strong>
-  <p>If several AI agents agree, did they independently check the evidence or just follow one another? I’m interested in how people can tell the difference.</p>
-  <div class="qw-links"><a href="#projects">Open-source projects →</a><a href="/writing/">Essays &amp; ideas →</a><a href="#research-contact">Research contact →</a></div>
-</aside>
+<div class="qw-links"><a href="#projects">Open-source projects →</a><a href="/writing/">Essays &amp; ideas →</a><a href="#research-contact">Research contact →</a></div>
 
 <div class="qw-pipeline">
   <div class="qw-stage">
@@ -425,7 +421,7 @@ Click a topic to filter; my name is shown in **bold**. The complete list is on m
 
 <div class="qw-now" id="research-contact">
   <strong>Research collaborations</strong>
-  <p>I’m especially interested in evaluating LLM judges, reducing bias in reasoning models and studying how people oversee AI agents. For a research collaboration, email <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> with the question or dataset you’re working on.</p>
+  <p>I’m especially interested in evaluating LLM judges and reducing bias in reasoning models. For a research collaboration, email <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> with the question or dataset you’re working on.</p>
 </div>
 
 # 📖 Education

@@ -11,11 +11,6 @@ excerpt: "Qian Wang，新加坡国立大学计算机科学博士候选人，主�
 
 我在[新加坡国立大学计算机学院](https://www.comp.nus.edu.sg/)攻读博士，导师是[Bingsheng He教授](https://www.comp.nus.edu.sg/~hebs/)。我的主要研究方向是**可信人工智能（Trustworthy AI）**。我想弄清楚，哪些因素会干扰大模型的判断，以及怎样通过评测和训练减少这些偏差。
 
-<aside class="qw-now">
-  <strong>最近在想（2027年1月）</strong>
-  <p>几个智能体给出相同的答案，是因为它们各自核实了证据，还是因为它们在互相跟随？人怎样才能分辨这两种情况？</p>
-</aside>
-
 ## 我在研究什么
 
 **决策偏见。** 如果只告诉模型“其他评委都选了B”，它会改判吗？[我们研究了这类偏见](https://arxiv.org/abs/2504.09946)，又尝试用[强化学习](https://arxiv.org/abs/2602.01528)训练模型，让它根据题目里的证据独立判断。
@@ -36,4 +31,4 @@ excerpt: "Qian Wang，新加坡国立大学计算机科学博士候选人，主�
 
 ## 写作与合作
 
-我在[小红书](https://www.xiaohongshu.com/user/profile/{{ site.author.xiaohongshu }})和[X](https://x.com/{{ site.author.twitter }})记录做研究的过程，也把一些问题写成[长文](/writing/)。研究合作方向包括大模型评测、推理偏见、多智能体协作与人机协作。联系邮箱是[{{ site.author.email }}](mailto:{{ site.author.email }})。
+我在[小红书](https://www.xiaohongshu.com/user/profile/{{ site.author.xiaohongshu }})和[X](https://x.com/{{ site.author.twitter }})记录做研究的过程，也把一些问题写成[长文](/writing/)。研究合作方向包括大模型评测、推理偏见与多智能体协作。联系邮箱是[{{ site.author.email }}](mailto:{{ site.author.email }})。
